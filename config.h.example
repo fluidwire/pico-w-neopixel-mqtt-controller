@@ -1,0 +1,24 @@
+// config.h.example - copy this file to config.h and fill in your own values.
+// config.h is .gitignore'd so your secrets never leave your machine.
+
+#pragma once
+
+// --- WiFi -------------------------------------------------------------------
+#define WIFI_SSID      "your-wifi-ssid"
+#define WIFI_PASSWORD  "your-wifi-password"
+
+// --- MQTT broker ------------------------------------------------------------
+// Public test broker (no auth): "broker.hivemq.com" or "test.mosquitto.org", port 1883
+#define MQTT_HOST         "broker.hivemq.com"
+#define MQTT_PORT         1883
+#define MQTT_CLIENT_ID    "fluidwire-picow-neopixel"   // must be unique per device
+#define MQTT_USER         ""        // leave blank for anonymous brokers
+#define MQTT_PASSWORD     ""
+#define MQTT_CMD_TOPIC    "fluidwire/demo/neopixel/set"
+#define MQTT_STATE_TOPIC  "fluidwire/demo/neopixel/state"   // retained
+
+// --- Strip ------------------------------------------------------------------
+#define LED_COUNT          16     // number of LEDs on your strip / ring
+#define MAX_BRIGHTNESS     80     // 0-255 cap; keep low when powered from USB
+#define BREATHE_PERIOD_MS  4000   // one full breathe cycle
+#define CHASE_STEP_MS      60     // ms per chase step

@@ -1,0 +1,6 @@
+config.h
+build/
+.pio/
+.vscode/
+*.bin
+*.uf2
